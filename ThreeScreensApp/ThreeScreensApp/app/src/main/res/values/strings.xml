@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ThreeScreensApp</string>
+    <string name="title_activity_name_plate_extraction">NamePlateExtractionActivity</string>
+    <string name="title_activity_json_preview">JsonPreviewActivity</string>
+</resources>
